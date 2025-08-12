@@ -1,0 +1,1 @@
+{"version":3,"file":"Invoice.d.ts","sourceRoot":"","sources":["../../src/classes/Invoice.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,EAAE,YAAY,EAAE,MAAM,8BAA8B,CAAA;AAChE,qBAAa,OAAQ,YAAW,YAAY;IAKpC,QAAQ,CAAC,MAAM,EAAE,MAAM;IACvB,OAAO,CAAC,OAAO;IACR,MAAM,EAAE,MAAM;gBAFZ,MAAM,EAAE,MAAM,EACf,OAAO,EAAE,MAAM,EAChB,MAAM,EAAE,MAAM;IAMzB,MAAM;CAGT"}
